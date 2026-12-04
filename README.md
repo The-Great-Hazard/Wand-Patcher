@@ -119,7 +119,7 @@ These observations are transparency notes, not a security certification.
 This project is licensed under the MIT License.
 See the [LICENSE](LICENSE) file for details.
 
-Copyright (c) 2026 Ali Hosseini (The Great Hazard).
+Copyright (c) 2026 The Great Hazard.
 
 ---
 

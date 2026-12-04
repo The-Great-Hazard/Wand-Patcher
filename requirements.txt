@@ -1,0 +1,4 @@
+asarx==0.1.0
+Pillow==12.3.0
+pygame-ce==2.5.8
+pathlib; python_version < "3.4"
